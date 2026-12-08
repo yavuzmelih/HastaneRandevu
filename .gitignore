@@ -1,0 +1,27 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Derleme çıktıları
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+
+# NuGet paketleri (Visual Studio açılışta geri yükler)
+packages/
+*.nupkg
+
+# Test sonuçları
+TestResults/
+*.trx
+
+# Diğer
+*.log
+*.cache
+Thumbs.db

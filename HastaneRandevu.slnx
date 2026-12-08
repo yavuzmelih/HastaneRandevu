@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="HastaneRandevu.Tests/HastaneRandevu.Tests.csproj" Id="722b2c9e-5ea2-4469-8d8e-afbde2571d62" />
+  <Project Path="HastaneRandevu/HastaneRandevu.csproj" Id="d4cc481a-0e2a-4274-a4df-d2bfecc335c2" />
+</Solution>
